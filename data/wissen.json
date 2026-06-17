@@ -1,0 +1,182 @@
+[
+  {
+    "id": "fermentiert",
+    "topics": ["mikrobiom", "langlebigkeit"],
+    "title": "Fermentierte Lebensmittel",
+    "evidence": "stark",
+    "summary": "Regelmäßig fermentierte Lebensmittel erhöhen die Vielfalt der Darmbakterien und senken messbar Entzündungsmarker im Blut.",
+    "how": "Täglich 1–2 Portionen: Kefir, Naturjoghurt, Sauerkraut, Kimchi, Miso, Kombucha. Mehr Portionen = stärkerer Effekt. Möglichst nicht-pasteurisiert (lebende Kulturen).",
+    "source": { "text": "Stanford Medicine / Cell 2021 (Wastyk & Sonnenburg)", "url": "https://med.stanford.edu/news/all-news/2021/07/fermented-food-diet-increases-microbiome-diversity-lowers-inflammation.html" }
+  },
+  {
+    "id": "pflanzenvielfalt",
+    "topics": ["mikrobiom", "langlebigkeit"],
+    "title": "30 verschiedene Pflanzen pro Woche",
+    "evidence": "moderat",
+    "summary": "Wer rund 30 unterschiedliche Pflanzen pro Woche isst, hat eine deutlich vielfältigere Darmflora als Menschen mit weniger als 10 — Vielfalt schlägt Menge.",
+    "how": "Zählen erlaubt: Gemüse, Obst, Hülsenfrüchte, Nüsse, Samen, Vollkorn, Kräuter & Gewürze. Sorten und Farben bewusst variieren.",
+    "source": { "text": "American Gut Project (McDonald et al. 2018), The Microsetta Initiative", "url": "https://microsetta.ucsd.edu/30-plants-per-week/" }
+  },
+  {
+    "id": "ballaststoffe",
+    "topics": ["mikrobiom", "verdauung", "langlebigkeit"],
+    "title": "Ballaststoffe",
+    "evidence": "stark",
+    "summary": "Ballaststoffe füttern nützliche Darmbakterien (→ kurzkettige Fettsäuren), fördern Sättigung und Stuhlregelmäßigkeit und sind mit geringerer Sterblichkeit verbunden.",
+    "how": "Ziel ≥ 30 g/Tag: Hülsenfrüchte, Hafer, Vollkorn, Gemüse, Beeren, Leinsamen. Langsam steigern und viel Wasser trinken, sonst gibt's Blähungen.",
+    "source": { "text": "Reynolds et al., The Lancet 2019 (Ballaststoff-Meta-Analyse)", "url": "" }
+  },
+  {
+    "id": "mediterran",
+    "topics": ["langlebigkeit", "allgemein"],
+    "title": "Mediterrane Ernährung",
+    "evidence": "stark",
+    "summary": "Mediterrane Kost senkte in der PREDIMED-Studie schwere Herz-Kreislauf-Ereignisse um ~30 % und ist in großen Beobachtungsstudien mit längerer Lebenserwartung verbunden.",
+    "how": "Viel Gemüse/Obst/Hülsenfrüchte/Vollkorn, natives Olivenöl als Hauptfett, Nüsse, Fisch 2×/Woche; wenig rotes/verarbeitetes Fleisch und Zucker.",
+    "source": { "text": "Advances in Nutrition 2022 — Lehren aus PREDIMED", "url": "https://advances.nutrition.org/article/S2161-8313(22)01211-X/fulltext" }
+  },
+  {
+    "id": "olivenoel",
+    "topics": ["langlebigkeit", "haut", "gelenke"],
+    "title": "Natives Olivenöl extra",
+    "evidence": "moderat",
+    "summary": "Liefert entzündungshemmende Polyphenole (u. a. Oleocanthal) — ein zentraler Wirkbaustein der mediterranen Kost.",
+    "how": "Als Hauptfett verwenden, gern kalt über Speisen. 'Nativ extra' (extra virgin) wählen, dunkle Flasche, kühl lagern.",
+    "source": { "text": "Advances in Nutrition 2022 (PREDIMED-Kontext)", "url": "https://advances.nutrition.org/article/S2161-8313(22)01211-X/fulltext" }
+  },
+  {
+    "id": "omega3",
+    "topics": ["langlebigkeit", "haut", "gelenke"],
+    "title": "Omega-3 (EPA/DHA)",
+    "evidence": "stark",
+    "summary": "Omega-3 aus fettem Fisch wirkt entzündungshemmend. Für die Haut moderat belegt: kann UV-bedingte Entzündung und Photoalterung verringern.",
+    "how": "Fetter Fisch 2×/Woche (Lachs, Makrele, Sardine, Hering). Pflanzlich: Leinsamen/Walnüsse (ALA) — schwächer, da der Körper nur wenig in EPA/DHA umwandelt.",
+    "source": { "text": "Pilkington et al., Experimental Dermatology 2011 (Photoprotektion)", "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1600-0625.2011.01294.x" }
+  },
+  {
+    "id": "protein-leucin",
+    "topics": ["muskel"],
+    "title": "Protein & Leucin",
+    "evidence": "stark",
+    "summary": "Für Muskelaufbau und -erhalt ist ausreichend Protein mit genug Leucin entscheidend — Leucin ist der Hauptauslöser der Muskelproteinsynthese.",
+    "how": "~1.6–2.0 g Protein/kg/Tag, verteilt auf Mahlzeiten mit je ~25–40 g Protein (≈ 2.5–3 g Leucin). Leucinreich: Skyr/Molke, Eier, Fisch, Geflügel, Soja, Linsen + Getreide.",
+    "source": { "text": "Gatorade Sports Science Institute — Protein & Active Aging", "url": "https://www.gssiweb.org/sports-science-exchange/article/sse-160-dietary-protein-to-support-active-aging" }
+  },
+  {
+    "id": "kreatin",
+    "topics": ["muskel"],
+    "title": "Kreatin-Monohydrat",
+    "evidence": "stark",
+    "summary": "Das am besten untersuchte Supplement für Kraft und Muskelmasse: zusammen mit Krafttraining +1.1–1.5 kg fettfreie Masse, mit sehr gutem Sicherheitsprofil über 25+ Jahre Forschung.",
+    "how": "3–5 g/Tag dauerhaft (eine 'Ladephase' ist nicht nötig). Günstig — schlichtes 'Monohydrat' genügt. Wirkt nur mit Krafttraining.",
+    "source": { "text": "Gatorade Sports Science Institute — Kreatin: 25 Jahre Forschung", "url": "https://www.gssiweb.org/sports-science-exchange/article/the-safety-and-efficacy-of-creatine-monohydrate-supplementation-what-we-have-learned-from-the-past-25-years-of-research" }
+  },
+  {
+    "id": "protein-stoffwechsel",
+    "topics": ["stoffwechsel", "muskel"],
+    "title": "Protein als „Stoffwechsel-Hebel\"",
+    "evidence": "stark",
+    "summary": "Protein hat den höchsten thermischen Effekt aller Makronährstoffe (die Verdauung verbraucht Energie) und sättigt am stärksten — der realistischste Hebel für den Stoffwechsel.",
+    "how": "Bei jeder Mahlzeit eine Proteinquelle. Kombiniert mit Krafttraining für mehr Muskelmasse = höherer Grundumsatz.",
+    "source": { "text": "Gatorade Sports Science Institute — Protein & Active Aging", "url": "https://www.gssiweb.org/sports-science-exchange/article/sse-160-dietary-protein-to-support-active-aging" }
+  },
+  {
+    "id": "pfefferminzoel",
+    "topics": ["verdauung"],
+    "title": "Pfefferminzöl-Kapseln",
+    "evidence": "moderat",
+    "summary": "Magensaftresistente Pfefferminzöl-Kapseln lindern kurzfristig Reizdarm-Beschwerden inkl. Blähungen, Gas und Bauchschmerz — von der ACG empfohlen.",
+    "how": "Enteric-coated (magensaftresistente) Kapseln vor den Mahlzeiten, kurzfristig. Pfefferminztee wirkt schwächer. Bei Sodbrennen/Reflux vorsichtig.",
+    "source": { "text": "ACG Clinical Guideline: Reizdarm (Am J Gastroenterol 2021)", "url": "https://journals.lww.com/ajg/fulltext/2021/01000/acg_clinical_guideline__management_of_irritable.11.aspx" }
+  },
+  {
+    "id": "ingwer",
+    "topics": ["verdauung"],
+    "title": "Ingwer",
+    "evidence": "moderat",
+    "summary": "Ingwer beschleunigt die Magenentleerung und hilft gegen Übelkeit und Völlegefühl.",
+    "how": "Frisch als Tee oder im Essen. Auch gegen Reise- und Schwangerschaftsübelkeit gut belegt.",
+    "source": { "text": "NCCIH (US National Center for Complementary and Integrative Health)", "url": "https://www.nccih.nih.gov/health/ginger" }
+  },
+  {
+    "id": "low-fodmap",
+    "topics": ["verdauung"],
+    "title": "FODMAP-arme Ernährung (gegen Blähungen)",
+    "evidence": "stark",
+    "summary": "Eine vorübergehend FODMAP-arme Ernährung ist die am besten belegte Ernährungsstrategie gegen Reizdarm-Blähungen.",
+    "how": "Phasenweise: 2–6 Wochen FODMAP-arm, dann gezielt wieder einführen, um Auslöser zu finden. Am besten mit Ernährungsfachperson — nicht dauerhaft stark einschränken.",
+    "source": { "text": "Monash University (Entwickler der Low-FODMAP-Diät)", "url": "https://www.monashfodmap.com/about-fodmap-and-ibs/" }
+  },
+  {
+    "id": "chia-lein",
+    "topics": ["verdauung", "allgemein"],
+    "title": "Chia- & Leinsamen (richtig eingeordnet)",
+    "evidence": "moderat",
+    "summary": "Liefern Ballaststoffe und pflanzliches Omega-3 (ALA). Gut für die Regelmäßigkeit — aber kein „Superfood-Wunder\", und zu viel zu schnell verstärkt Blähungen.",
+    "how": "1–2 EL/Tag, gut einweichen und viel Wasser dazu. Leinsamen geschrotet (sonst unverdaut). Langsam steigern.",
+    "source": { "text": "Allgemeiner Ernährungs-Konsens (Ballaststoffe + ALA-Gehalt)", "url": "" }
+  },
+  {
+    "id": "vitc-haut",
+    "topics": ["haut"],
+    "title": "Vitamin C & Antioxidantien für die Haut",
+    "evidence": "moderat",
+    "summary": "Vitamin C ist nötig für die Kollagenbildung. Antioxidantien (v. a. Vitamin C + E zusammen, Polyphenole) können die Haut von innen mäßig vor UV- und oxidativem Stress schützen — Kombi wirkt besser als einzeln.",
+    "how": "Bunt & polyphenolreich essen: Beeren, Zitrus, Paprika, grünes Gemüse, grüner Tee, Olivenöl. Topisches Vitamin-C-Serum ergänzt von außen. Ersetzt KEINEN Sonnenschutz.",
+    "source": { "text": "Linus Pauling Institute, Oregon State University — Vitamin C & Skin", "url": "https://lpi.oregonstate.edu/mic/health-disease/skin-health/vitamin-C" }
+  },
+  {
+    "id": "haare-naehrstoffe",
+    "topics": ["haare"],
+    "title": "Nährstoffe fürs Haar",
+    "evidence": "moderat",
+    "summary": "Haarausfall hängt oft mit Mängeln zusammen: Eisen (v. a. Ferritin), Zink, Protein und Vitamin D sind die relevanten Stellschrauben.",
+    "how": "Eiweißreich essen; Eisenquellen (Linsen, Fleisch, Spinat) mit Vitamin C kombinieren für bessere Aufnahme. Bei Verdacht Ferritin- und Vitamin-D-Bluttest.",
+    "source": { "text": "Dermatologische Übersichtsliteratur zu Haarausfall & Mikronährstoffen", "url": "" }
+  },
+  {
+    "id": "biotin",
+    "topics": ["haare"],
+    "title": "Biotin-Präparate für die Haare",
+    "evidence": "hype",
+    "summary": "Biotin fördert Haarwachstum NUR bei echtem (sehr seltenem) Biotinmangel. Bei gesunden Menschen gibt es keinen belegten Nutzen — trotz starker Bewerbung.",
+    "how": "Statt Biotin-Pillen lieber Eisen-, Zink-, Protein- und Vitamin-D-Status prüfen. Achtung: hochdosiertes Biotin kann Bluttests (z. B. Schilddrüse) verfälschen.",
+    "source": { "text": "JCAD 2024 — „Biotin for Hair Loss: Teasing Out the Evidence\"", "url": "https://jcadonline.com/biotin-for-hair-loss-evidence/" }
+  },
+  {
+    "id": "kollagen",
+    "topics": ["haut", "gelenke"],
+    "title": "Kollagen-Präparate",
+    "evidence": "schwach",
+    "summary": "Viele Studien zeigen bessere Hautfeuchte/-elastizität — ABER hochwertige und unabhängig finanzierte Studien finden oft KEINEN Effekt (starker Industrie-Bias). Vorsicht mit Versprechen.",
+    "how": "Falls ausprobieren: 2.5–10 g/Tag hydrolysiertes Kollagen über 8–12 Wochen, mit realistischen Erwartungen. Eine eiweißreiche Kost + Vitamin C liefert die Bausteine ohnehin.",
+    "source": { "text": "Systematic Review & Meta-Analyse, Am J Med 2025", "url": "https://www.amjmed.com/article/S0002-9343(25)00283-9/abstract" }
+  },
+  {
+    "id": "glucosamin",
+    "topics": ["gelenke"],
+    "title": "Glucosamin / Chondroitin",
+    "evidence": "schwach",
+    "summary": "Bei Kniearthrose widersprüchlich: einige Studien zeigen Schmerzlinderung, hochwertige Studien oft keinen klaren Effekt. Sicher, aber kein verlässlicher Nutzen.",
+    "how": "Wenn Versuch: 1500 mg Glucosamin + 1200 mg Chondroitin/Tag über mehrere Wochen testen. Wichtiger für Gelenke: Bewegung, Krafttraining, gesundes Gewicht.",
+    "source": { "text": "Systematic Review, PMC 2024 (Glucosamin/Chondroitin)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12250884/" }
+  },
+  {
+    "id": "kurkuma",
+    "topics": ["gelenke", "allgemein"],
+    "title": "Kurkuma / Curcumin",
+    "evidence": "moderat",
+    "summary": "Kann Arthrose-Schmerzen lindern (in einigen Studien ähnlich wirksam wie Schmerzmittel) — die Sicherheit der Evidenz ist aber niedrig, und pures Kurkuma wird schlecht aufgenommen.",
+    "how": "Mit Fett + schwarzem Pfeffer (Piperin) kombinieren oder eine bioverfügbare Formulierung wählen. Als Gewürz unbedenklich; hochdosierte Extrakte mit Vorsicht (z. B. bei Blutverdünnern).",
+    "source": { "text": "NCCIH — Turmeric: Usefulness and Safety", "url": "https://www.nccih.nih.gov/health/turmeric" }
+  },
+  {
+    "id": "apfelessig",
+    "topics": ["stoffwechsel"],
+    "title": "Apfelessig",
+    "evidence": "schwach",
+    "summary": "Senkt den Blutzucker nach Mahlzeiten leicht (kleiner, realer Effekt). Als Abnehm- oder „Stoffwechsel-Booster\" ist er aber deutlich überschätzt.",
+    "how": "Falls genutzt: 1 EL in einem Glas Wasser zur Mahlzeit, gut verdünnen (schützt den Zahnschmelz). Kein Ersatz für die Gesamternährung.",
+    "source": { "text": "Systematic Reviews: Frontiers in Nutrition 2025 / Diabetes Res Clin Pract 2017", "url": "https://pubmed.ncbi.nlm.nih.gov/28292654/" }
+  }
+]
